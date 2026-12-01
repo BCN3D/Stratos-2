@@ -1,3 +1,9 @@
+[2.4.0]
+
+* Omega I60, Omega I60 G2 and Aurora:
+  - Omega Impact ABS: chamber temperature set to 70 °C.
+  - All print settings can now be adjusted in Custom mode without logging in.
+
 [2.3.0]
 
 * Added Aurora
