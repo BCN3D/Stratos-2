@@ -7,7 +7,7 @@
       <color>White</color>
       <label>Omega Impact ABS</label>
     </name>
-    <version>2</version>
+    <version>3</version>
     <GUID>9eb52e73-5cb8-4117-9b31-4762b39071bb</GUID>
     <color_code>#133033</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-impact-abs-bcn3d-filaments/</instruction_link>
@@ -15,7 +15,7 @@
     <adhesion_info>Print on bare glass. Use tape for cold build plates.</adhesion_info>
   </metadata>
   <properties>
-    <density>1.04</density>
+    <density>1.035</density>
     <diameter>1.75</diameter>
   </properties>
   <settings>
