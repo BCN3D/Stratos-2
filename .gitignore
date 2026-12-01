@@ -103,3 +103,8 @@ Ultimaker-Cura.spec
 /resources/bundled_packages/bundled_*.json
 curaengine_plugin_gradual_flow
 curaengine_plugin_gradual_flow.exe
+
+# Claude Code (documentación y configuración locales, no se versionan)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
