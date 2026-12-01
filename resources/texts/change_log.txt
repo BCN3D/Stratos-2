@@ -3,6 +3,8 @@
 * Omega I60, Omega I60 G2 and Aurora:
   - Omega Impact ABS: chamber temperature set to 70 °C.
   - All print settings can now be adjusted in Custom mode without logging in.
+  - Added Omega Impact ABS profile for Omega Hotend Tip 0.4 HF (replaces the previous 0.4 HF draft profile).
+  - Added Omega Resistant Nylon support and profile for Omega Hotend Tip 0.4 HF.
 
 [2.3.0]
 
