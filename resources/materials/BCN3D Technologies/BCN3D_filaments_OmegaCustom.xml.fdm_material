@@ -7,7 +7,7 @@
       <color>Black</color>
       <label>Omega Custom</label>
     </name>
-    <version>10</version>
+    <version>11</version>
     <GUID>23ab5ec3-903f-4fb2-ab84-e851258567eb</GUID>
     <color_code>#133033</color_code>
     <adhesion_info>Print on bare glass. Use tape for cold build plates.</adhesion_info>
@@ -28,6 +28,8 @@
     <setting key="retraction speed">35.0</setting>
     <machine>
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
+      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
+      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
       <hotend id="Omega Hotend Tip 0.6 HR" />

@@ -8,7 +8,7 @@
       <label>Ultrafuse PC ABS</label>
     </name>
     <description />
-    <version>2</version>
+    <version>3</version>
     <GUID>3c333876-b0c1-486f-8fe0-0b1c7422a11a</GUID>
     <color_code>#343537</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/?fwp_third_party_suppliers=basf</instruction_link>
@@ -30,6 +30,8 @@
     <setting key="retraction speed">35.0</setting>
     <machine>
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
+      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
+      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
       <hotend id="Omega Hotend Tip 0.6 HR">
