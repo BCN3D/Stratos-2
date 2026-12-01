@@ -23,12 +23,22 @@ _OBSOLETE_PREFIXES = ("bcn3dw50g2_", "bcn3dw27g2_")
 _OBSOLETE_MATERIAL_MARK = "_G2_"
 _DEFAULT_VARIANT_FILE = "{machine}_e3D_-_0.4mm_-_RevoX"  # "Omega Hotend Tip 0.4 HR"
 
+# Materials excluded on Epsilon X (keep in sync with "exclude_materials" in bcn3dx50/bcn3dx27.def.json).
+# Their machine-specific containers for Epsilon X (e.g. "BCN3D_filaments_OmegaImpact_bcn3dx27_Omega_Hotend_Tip_0.4_HR")
+# no longer exist, so stacks still using them (e.g. created with a 2.4.0 pre-release) must be reset too.
+_EXCLUDED_MATERIALS = ("BCN3D_filaments_OmegaImpact", "BCN3D_Filaments_OmegaTooling", "BCN3D_filaments_OmegaCustom",
+                       "BCN3D_filaments_OmegaResistantNylon", "BCN3D_filaments_OmegaProto", "polymaker_polysupport_175",
+                       "polymaker_polycast_175", "basf_pc_abs_175", "SmartMaterials_asa_175")
+
 # Container positions in a stack file ([containers] section).
 _QUALITY_CHANGES, _INTENT, _QUALITY, _MATERIAL, _VARIANT, _DEFINITION = "1", "2", "3", "4", "5", "7"
 
 
 def _isObsolete(container_id: str) -> bool:
-    return container_id.startswith(_OBSOLETE_PREFIXES) or _OBSOLETE_MATERIAL_MARK in container_id
+    if container_id.startswith(_OBSOLETE_PREFIXES) or _OBSOLETE_MATERIAL_MARK in container_id:
+        return True
+    return any(container_id.startswith(material + "_" + machine + "_")
+               for material in _EXCLUDED_MATERIALS for machine in _EPSILON_X_MACHINES)
 
 
 def _machineOf(definition_id: str) -> str:
@@ -56,8 +66,12 @@ def _migrateStackFile(path: str) -> bool:
         _INTENT: "empty_intent",
         _QUALITY: "empty_quality",
         _MATERIAL: "empty_material",
-        _VARIANT: _DEFAULT_VARIANT_FILE.format(machine = machine) if is_extruder else "empty_variant",
     }
+    current_variant = containers.get(_VARIANT, "")
+    if not is_extruder:
+        changes[_VARIANT] = "empty_variant"
+    elif _isObsolete(current_variant) or not current_variant.startswith(machine + "_e3D_"):
+        changes[_VARIANT] = _DEFAULT_VARIANT_FILE.format(machine = machine)
     for position, new_id in changes.items():
         if position in containers:
             containers[position] = new_id
