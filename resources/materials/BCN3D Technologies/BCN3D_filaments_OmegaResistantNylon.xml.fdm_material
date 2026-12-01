@@ -7,7 +7,7 @@
       <color>Generic</color>
       <label>Omega Resistant Nylon</label>
     </name>
-    <version>10</version>
+    <version>11</version>
     <GUID>c8209adb-c799-4067-893a-f0ea690010c0</GUID>
     <color_code>#474743</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-resistant-nylon-bcn3d-filaments/</instruction_link>
@@ -36,7 +36,6 @@
           <setting key="hardware compatible">no</setting>
         </hotend>
         <hotend id="Omega Hotend Tip 0.4 HF">
-          <setting key="hardware compatible">no</setting>
         </hotend>
         <hotend id="Omega Hotend Tip 0.6 HF">
           <setting key="hardware compatible">no</setting>
@@ -65,7 +64,6 @@
           <setting key="hardware compatible">no</setting>
         </hotend>
         <hotend id="Omega Hotend Tip 0.4 HF">
-          <setting key="hardware compatible">no</setting>
         </hotend>
         <hotend id="Omega Hotend Tip 0.6 HF">
           <setting key="hardware compatible">no</setting>
