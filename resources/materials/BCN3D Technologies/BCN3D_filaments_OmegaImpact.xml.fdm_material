@@ -7,7 +7,7 @@
       <color>White</color>
       <label>Omega Impact ABS</label>
     </name>
-    <version>14</version>
+    <version>15</version>
     <GUID>23ab5333-944f-4aa2-ab84-e832158567eb</GUID>
     <color_code>#133033</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-impact-abs-bcn3d-filaments/</instruction_link>
@@ -30,8 +30,6 @@
     <setting key="retraction speed">35.0</setting>
     <machine>
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
-      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
-      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
       <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>

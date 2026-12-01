@@ -7,7 +7,7 @@
       <color>white</color>
       <label>Omega Tooling CF</label>
     </name>
-    <version>12</version>
+    <version>13</version>
     <GUID>bb424be7-1eaa-4ba8-8965-56e835c22fa4</GUID>
     <color_code>#363534</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-tooling-cf-bcn3d-filaments/</instruction_link>
@@ -30,8 +30,6 @@
     <setting key="retraction speed">35.0</setting>
         <machine>
             <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
-            <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
-            <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
             <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
             <hotend id="0.4mm">
                 <setting key="hardware compatible">no</setting>

@@ -7,6 +7,7 @@
         "visible": true,
         "file_formats": "text/x-gcode",
         "platform": "bcn3domega_bed.stl",
+        "exclude_materials": [ "BCN3D_filaments_EpsilonImpact" ],
         "machine_extruder_trains":
         {
             "0": "bcn3domega_extruder_left",

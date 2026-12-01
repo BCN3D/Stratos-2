@@ -8,7 +8,8 @@
   - Aurora: material and hotend compatibility now matches the Omega I60.
 
 * Epsilon X50 and Epsilon X27:
-  - Now use the Omega hotends (Omega Hotend Tip 0.4 HR, 0.4 HF, 0.6 HR and 0.6 HF), profiles and materials.
+  - Now use the Omega hotends (Omega Hotend Tip 0.4 HR, 0.4 HF, 0.6 HR and 0.6 HF) and Omega print profiles.
+  - Omega Impact ABS is the available material; you can still add your own materials and create custom profiles.
   - Maximum nozzle temperature aligned with the Omega I60.
   - Removed the heated chamber temperature, as these printers have no heated chamber.
   - Epsilon X50 and X27 printers configured with a previous version are updated automatically to the Omega hotends.

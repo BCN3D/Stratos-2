@@ -5,11 +5,23 @@
     "metadata":
     {
         "platform": "bcn3depsilon_bed.stl",
+        "exclude_materials": [
+            "BCN3D_filaments_OmegaImpact",
+            "BCN3D_Filaments_OmegaTooling",
+            "BCN3D_filaments_OmegaCustom",
+            "BCN3D_filaments_OmegaResistantNylon",
+            "BCN3D_filaments_OmegaProto",
+            "polymaker_polysupport_175",
+            "polymaker_polycast_175",
+            "basf_pc_abs_175",
+            "SmartMaterials_asa_175"
+        ],
         "machine_extruder_trains":
         {
             "0": "bcn3dx50_extruder_left",
             "1": "bcn3dx50_extruder_right"
         },
+        "preferred_material": "BCN3D_filaments_EpsilonImpact",
         "quality_definition": "bcn3domega",
         "weight": "1"
     },

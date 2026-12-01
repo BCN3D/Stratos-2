@@ -8,7 +8,7 @@
       <label>PolyCast</label>
     </name>
     <description />
-    <version>4</version>
+    <version>5</version>
     <GUID>1f9b5f7c-e281-4c91-873f-124e3dda31b6</GUID>
     <color_code>#FEFEFE</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/</instruction_link>
@@ -30,8 +30,6 @@
     <setting key="retraction speed">35.0</setting>
     <machine>
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
-      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
-      <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
       <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
