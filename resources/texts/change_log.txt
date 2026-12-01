@@ -9,8 +9,8 @@
 * Materials:
   - Corrected material densities to improve estimated print weight and cost:
     ABS (Omega Impact ABS, BCN3D, Generic and Smart Materials) 1.04 g/cm³, BCN3D PLA 1.24 g/cm³,
-    Smart Materials ASA 1.17 g/cm³, BCN3D PP GF30 0.97 g/cm³, Ultrafuse PA6 GF30 1.17 g/cm³
-    and Matterhackers Nylon 1.12 g/cm³.
+    Smart Materials ASA 1.17 g/cm³, BCN3D PP GF30 0.97 g/cm³, Ultrafuse PA6 GF30 1.17 g/cm³,
+    Matterhackers Nylon 1.12 g/cm³, Ultrafuse PC ABS 1.19 g/cm³, PolyCast 1.1 g/cm³ and PolySupport 1.22 g/cm³.
 
 [2.3.0]
 

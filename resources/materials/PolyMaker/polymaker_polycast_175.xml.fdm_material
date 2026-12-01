@@ -8,14 +8,14 @@
       <label>PolyCast</label>
     </name>
     <description />
-    <version>1</version>
+    <version>2</version>
     <GUID>1f9b5f7c-e281-4c91-873f-124e3dda31b6</GUID>
     <color_code>#FEFEFE</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/</instruction_link>
     <adhesion_info />
   </metadata>
   <properties>
-    <density>1.27</density>
+    <density>1.1</density>
     <diameter>1.75</diameter>
   </properties>
   <settings>

@@ -8,14 +8,14 @@
       <label>Ultrafuse PC ABS</label>
     </name>
     <description />
-    <version>1</version>
+    <version>2</version>
     <GUID>3c333876-b0c1-486f-8fe0-0b1c7422a11a</GUID>
     <color_code>#343537</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/?fwp_third_party_suppliers=basf</instruction_link>
     <adhesion_info />
   </metadata>
   <properties>
-    <density>1.27</density>
+    <density>1.19</density>
     <diameter>1.75</diameter>
   </properties>
   <settings>
