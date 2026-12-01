@@ -9,7 +9,8 @@ Runs on startup, before the container registry loads the user's machine stacks.
 import configparser
 import glob
 import os
-from typing import Dict, List
+import urllib.parse
+from typing import Dict, List, Optional, Set
 
 from UM.Logger import Logger
 
@@ -22,6 +23,8 @@ _EPSILON_X_MACHINES = ("bcn3dx50", "bcn3dx27")
 _OBSOLETE_PREFIXES = ("bcn3dw50g2_", "bcn3dw27g2_")
 _OBSOLETE_MATERIAL_MARK = "_G2_"
 _DEFAULT_VARIANT_FILE = "{machine}_e3D_-_0.4mm_-_RevoX"  # "Omega Hotend Tip 0.4 HR"
+# Hotends renamed between versions (suffix after the machine id): old -> new.
+_RENAMED_VARIANTS = {"_e3D_-_1.0mm_-_RevoX": "_e3D_-_1.0mm_-_RevoHS"}  # 2.4.0 pre-release: 1.0 HR -> 1.0 HF
 
 # Materials excluded on Epsilon X (keep in sync with "exclude_materials" in bcn3dx50/bcn3dx27.def.json).
 # Their machine-specific containers for Epsilon X (e.g. "BCN3D_filaments_OmegaImpact_bcn3dx27_Omega_Hotend_Tip_0.4_HR")
@@ -48,7 +51,7 @@ def _machineOf(definition_id: str) -> str:
     return ""
 
 
-def _migrateStackFile(path: str) -> bool:
+def _migrateStackFile(path: str, known_variants: Optional[Set[str]]) -> bool:
     parser = configparser.ConfigParser(interpolation = None)
     parser.read(path, encoding = "utf-8")
     if not parser.has_section("containers"):
@@ -57,21 +60,27 @@ def _migrateStackFile(path: str) -> bool:
     machine = _machineOf(containers.get(_DEFINITION, ""))
     if not machine:
         return False
-    if not any(_isObsolete(containers.get(position, "")) for position in (_QUALITY, _MATERIAL, _VARIANT, _QUALITY_CHANGES)):
-        return False  # Already migrated or created with the new definitions.
-
     is_extruder = parser.get("metadata", "type", fallback = "") == "extruder_train"
+    current_variant = containers.get(_VARIANT, "")
+    # A hotend that no longer exists (e.g. renamed between versions) would make Stratos discard the printer.
+    unknown_variant = is_extruder and known_variants is not None and current_variant not in known_variants
+    if not unknown_variant and not any(_isObsolete(containers.get(position, "")) for position in (_QUALITY, _MATERIAL, _VARIANT, _QUALITY_CHANGES)):
+        return False  # Already migrated or created with the current definitions.
+
     changes = {  # type: Dict[str, str]
         _QUALITY_CHANGES: "empty_quality_changes",
         _INTENT: "empty_intent",
         _QUALITY: "empty_quality",
         _MATERIAL: "empty_material",
     }
-    current_variant = containers.get(_VARIANT, "")
     if not is_extruder:
         changes[_VARIANT] = "empty_variant"
-    elif _isObsolete(current_variant) or not current_variant.startswith(machine + "_e3D_"):
-        changes[_VARIANT] = _DEFAULT_VARIANT_FILE.format(machine = machine)
+    elif unknown_variant or _isObsolete(current_variant) or not current_variant.startswith(machine + "_e3D_"):
+        renamed = _RENAMED_VARIANTS.get(current_variant[len(machine):]) if current_variant.startswith(machine) else None
+        if renamed and (known_variants is None or machine + renamed in known_variants):
+            changes[_VARIANT] = machine + renamed
+        else:
+            changes[_VARIANT] = _DEFAULT_VARIANT_FILE.format(machine = machine)
     for position, new_id in changes.items():
         if position in containers:
             containers[position] = new_id
@@ -81,19 +90,24 @@ def _migrateStackFile(path: str) -> bool:
     return True
 
 
-def migrateEpsilonXStacks(data_storage_path: str) -> List[str]:
-    """Reset Epsilon X50/X27 stacks created with Stratos <= 2.3 to Omega hotends.
+def migrateEpsilonXStacks(data_storage_path: str, variant_files: Optional[List[str]] = None) -> List[str]:
+    """Reset Epsilon X50/X27 stacks that reference containers that no longer exist.
 
-    Material and quality are emptied so Stratos selects the machine defaults on load.
-    Returns the list of migrated files. Safe to call on every start (idempotent).
+    Covers stacks created with Stratos <= 2.3 (Epsilon hotends, G2 materials), with pre-releases of 2.4
+    (Omega family materials) and hotends that were renamed/removed (checked against variant_files, the
+    paths of the installed variant profiles). Material and quality are emptied so Stratos selects the
+    machine defaults on load. Returns the list of migrated files. Safe to call on every start (idempotent).
     """
+    known_variants = None  # type: Optional[Set[str]]
+    if variant_files:
+        known_variants = {urllib.parse.unquote_plus(os.path.basename(f)).rsplit(".inst.cfg", 1)[0] for f in variant_files}
     migrated = []  # type: List[str]
     patterns = [os.path.join(data_storage_path, "machine_instances", "*.global.cfg"),
                 os.path.join(data_storage_path, "extruders", "*.extruder.cfg")]
     for pattern in patterns:
         for path in glob.glob(pattern):
             try:
-                if _migrateStackFile(path):
+                if _migrateStackFile(path, known_variants):
                     migrated.append(path)
             except Exception:
                 Logger.logException("w", "Could not migrate BCN3D stack file %s", path)
