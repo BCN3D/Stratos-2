@@ -594,6 +594,10 @@ class CuraApplication(QtApplication):
 
         self._container_registry.allMetadataLoaded.connect(ContainerRegistry.getInstance)
 
+        # BCN3D: update user stacks of printers whose hotends/profiles changed between versions.
+        from cura.Utils.BCN3Dutils.Bcn3dMigrations import migrateEpsilonXStacks
+        migrateEpsilonXStacks(Resources.getDataStoragePath())
+
         with self._container_registry.lockFile():
             self._container_registry.loadAllMetadata()
 
