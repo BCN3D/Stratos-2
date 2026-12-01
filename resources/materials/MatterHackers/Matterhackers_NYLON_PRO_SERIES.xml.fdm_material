@@ -8,7 +8,7 @@
             <color>Black</color>
         </name>
         <GUID>181963fc-8deb-4f0f-b923-2894019e0995</GUID>
-        <version>1</version>
+        <version>2</version>
         <color_code>#FCB36B</color_code>
         <instruction_link>https://www.bcn3d.com/open-filament-network/?fwp_third_party_suppliers=matterhackers</instruction_link> 
         <author>
@@ -17,7 +17,7 @@
         </supplier>
     </metadata>
     <properties>
-        <density>1.075</density>
+        <density>1.12</density>
         <diameter>2.85</diameter>
     </properties>
     <settings>

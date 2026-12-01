@@ -7,7 +7,7 @@
             <color>Black</color>
         </name>
         <GUID>137e9a95-7e6f-44a0-ae18-6c704283d8a5</GUID>
-        <version>1</version>
+        <version>2</version>
         <color_code>#343537</color_code>
         <instructions>http://bcn3dtechnologies.com/en/3d-printer-filaments</instructions>
         <instruction_link>https://www.bcn3d.com/product/pp-gf30-bcn3d-filaments/</instruction_link>
@@ -39,7 +39,7 @@
         </supplier>
     </metadata>
     <properties>
-        <density>0.94</density>
+        <density>0.97</density>
         <diameter>2.85</diameter>
     </properties>
     <settings>

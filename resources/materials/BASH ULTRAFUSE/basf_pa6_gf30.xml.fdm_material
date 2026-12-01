@@ -8,14 +8,14 @@
       <label>Ultrafuse PA6 GF30</label>
     </name>
     <description />
-    <version>1</version>
+    <version>2</version>
     <GUID>b34528f7-4301-446d-8791-db4405100357</GUID>
     <color_code>#343537</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/?fwp_third_party_suppliers=basf</instruction_link>
     <adhesion_info />
   </metadata>
   <properties>
-    <density>1.075</density>
+    <density>1.17</density>
     <diameter>2.85</diameter>
   </properties>
   <settings>

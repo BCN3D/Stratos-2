@@ -7,7 +7,7 @@
       <label>Smart Materials ASA</label>
       <color>White</color>
     </name>
-    <version>1</version>
+    <version>2</version>
     <GUID>0123112e-654f-499b-80ec-cfc1aaa58bd0</GUID>
       <color_code>#FFFFFF</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/</instruction_link> 
@@ -19,7 +19,7 @@
     <adhesion_info />
   </metadata>
   <properties>
-    <density>1.25</density>
+    <density>1.17</density>
     <diameter>1.75</diameter>
   </properties>
   <settings>

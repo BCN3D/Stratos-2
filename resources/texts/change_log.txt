@@ -7,7 +7,10 @@
   - Added Omega Resistant Nylon support and profile for Omega Hotend Tip 0.4 HF.
 
 * Materials:
-  - Corrected the density of Omega Impact ABS, BCN3D ABS, Generic ABS and Smart Materials ABS to 1.04 g/cm³ (improves estimated print weight and cost).
+  - Corrected material densities to improve estimated print weight and cost:
+    ABS (Omega Impact ABS, BCN3D, Generic and Smart Materials) 1.04 g/cm³, BCN3D PLA 1.24 g/cm³,
+    Smart Materials ASA 1.17 g/cm³, BCN3D PP GF30 0.97 g/cm³, Ultrafuse PA6 GF30 1.17 g/cm³
+    and Matterhackers Nylon 1.12 g/cm³.
 
 [2.3.0]
 

@@ -7,7 +7,7 @@
             <color>Green</color>
         </name>
         <GUID>cff9877a-bc72-4f6e-bd98-9c73f4fc2c2c</GUID>
-        <version>1</version>
+        <version>2</version>
         <color_code>#2AB954</color_code>
         <instructions>http://bcn3dtechnologies.com/en/3d-printer-filaments</instructions>
         <instruction_link>https://www.bcn3d.com/product/pla-bcn3d-filaments/</instruction_link>
@@ -39,7 +39,7 @@
         </supplier>
     </metadata>
     <properties>
-        <density>1.25</density>
+        <density>1.24</density>
         <diameter>1.75</diameter>
     </properties>
     <settings>

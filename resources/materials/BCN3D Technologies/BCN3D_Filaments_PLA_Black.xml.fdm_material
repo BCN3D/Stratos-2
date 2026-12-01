@@ -7,7 +7,7 @@
             <color>Black</color>
         </name>
         <GUID>535bed75-220b-43b8-87a8-46cabec74904</GUID>
-        <version>1</version>
+        <version>2</version>
         <color_code>#343537</color_code>
         <instructions>http://bcn3dtechnologies.com/en/3d-printer-filaments</instructions>
         <instruction_link>https://www.bcn3d.com/product/pla-bcn3d-filaments/</instruction_link>
@@ -39,7 +39,7 @@
         </supplier>
     </metadata>
     <properties>
-        <density>1.25</density>
+        <density>1.24</density>
         <diameter>2.85</diameter>
     </properties>
     <settings>
