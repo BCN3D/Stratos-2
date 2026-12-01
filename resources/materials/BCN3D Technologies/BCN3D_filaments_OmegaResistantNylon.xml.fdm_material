@@ -7,7 +7,7 @@
       <color>Generic</color>
       <label>Omega Resistant Nylon</label>
     </name>
-    <version>14</version>
+    <version>15</version>
     <GUID>c8209adb-c799-4067-893a-f0ea690010c0</GUID>
     <color_code>#474743</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-resistant-nylon-bcn3d-filaments/</instruction_link>
@@ -31,33 +31,6 @@
     <machine>
         <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
         <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
-        <hotend id="Omega Hotend Tip 0.4 HR">
-        </hotend>
-        <hotend id="Omega Hotend Tip 0.6 HR">
-          <setting key="hardware compatible">no</setting>
-        </hotend>
-        <hotend id="Omega Hotend Tip 0.4 HF">
-        </hotend>
-        <hotend id="Omega Hotend Tip 0.6 HF">
-          <setting key="hardware compatible">no</setting>
-        </hotend>
-        <hotend id="Hotend M (0.4mm)">
-            <setting key="hardware compatible">no</setting>
-        </hotend>
-        <hotend id="0.6mm">
-            <setting key="hardware compatible">no</setting>
-        </hotend>
-        <hotend id="Hotend X (0.6mm)">
-            <setting key="hardware compatible">no</setting>
-        </hotend>
-        <hotend id="0.8mm">
-            <setting key="hardware compatible">no</setting>
-        </hotend>
-        <hotend id="1.0mm">
-            <setting key="hardware compatible">no</setting>
-        </hotend>
-    </machine>
-    <machine>
         <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega2" />
         <hotend id="Omega Hotend Tip 0.4 HR">
         </hotend>

@@ -7,7 +7,7 @@
       <color>white</color>
       <label>Omega Tooling CF</label>
     </name>
-    <version>13</version>
+    <version>14</version>
     <GUID>bb424be7-1eaa-4ba8-8965-56e835c22fa4</GUID>
     <color_code>#363534</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-tooling-cf-bcn3d-filaments/</instruction_link>
@@ -31,27 +31,6 @@
         <machine>
             <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
             <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
-            <hotend id="0.4mm">
-                <setting key="hardware compatible">no</setting>
-            </hotend>
-            <hotend id="Hotend M (0.4mm)">
-                <setting key="hardware compatible">no</setting>
-            </hotend>
-            <hotend id="0.6mm">
-                <setting key="hardware compatible">no</setting>
-            </hotend>
-            <hotend id="Omega Hotend Tip 0.6 HR" />
-            <hotend id="Omega Hotend Tip 0.4 HR">
-                <setting key="hardware compatible">no</setting>
-            </hotend>
-            <hotend id="0.8mm">
-                <setting key="hardware compatible">no</setting>
-            </hotend>
-            <hotend id="1.0mm">
-                <setting key="hardware compatible">no</setting>
-            </hotend>
-        </machine>
-    <machine>
             <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega2" />
             <hotend id="0.4mm">
                 <setting key="hardware compatible">no</setting>

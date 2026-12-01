@@ -8,7 +8,7 @@
       <label>Ultrafuse PC ABS</label>
     </name>
     <description />
-    <version>5</version>
+    <version>6</version>
     <GUID>3c333876-b0c1-486f-8fe0-0b1c7422a11a</GUID>
     <color_code>#343537</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/?fwp_third_party_suppliers=basf</instruction_link>
@@ -31,34 +31,6 @@
     <machine>
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
       <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
-      <hotend id="Omega Hotend Tip 0.4 HR">
-      </hotend>
-      <hotend id="Omega Hotend Tip 0.6 HR">
-        <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="Omega Hotend Tip 0.4 HF">
-        <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="Omega Hotend Tip 0.6 HF">
-        <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="Hotend M (0.4mm)">
-          <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="0.6mm">
-          <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="Hotend X (0.6mm)">
-          <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="0.8mm">
-          <setting key="hardware compatible">no</setting>
-      </hotend>
-      <hotend id="1.0mm">
-          <setting key="hardware compatible">no</setting>
-      </hotend>
-    </machine>
-    <machine>
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega2" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
