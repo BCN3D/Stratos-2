@@ -6,6 +6,9 @@
   - Added Omega Impact ABS profile for Omega Hotend Tip 0.4 HF (replaces the previous 0.4 HF draft profile).
   - Added Omega Resistant Nylon support and profile for Omega Hotend Tip 0.4 HF.
 
+* Materials:
+  - Corrected the density of Omega Impact ABS, BCN3D ABS, Generic ABS and Smart Materials ABS to 1.04 g/cm³ (improves estimated print weight and cost).
+
 [2.3.0]
 
 * Added Aurora

@@ -6,7 +6,7 @@
       <material>Smart Materials ABS</material>
       <color>White</color>
     </name>
-    <version>1</version>
+    <version>2</version>
     <GUID>005e522e-b86f-453b-80ec-cfc115858bd0</GUID>
       <color_code>#FFFFFF</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/</instruction_link> 
@@ -18,7 +18,7 @@
     <adhesion_info />
   </metadata>
   <properties>
-    <density>1.25</density>
+    <density>1.04</density>
     <diameter>2.85</diameter>
   </properties>
   <settings>

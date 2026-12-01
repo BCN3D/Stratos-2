@@ -7,7 +7,7 @@
             <color>White</color>
         </name>
         <GUID>989f25f7-8b0e-47e5-a822-5862bc7bdb68</GUID>
-        <version>1</version>
+        <version>2</version>
         <color_code>#FEFEFE</color_code>
         <instructions>http://bcn3dtechnologies.com/en/3d-printer-filaments</instructions>
         <instruction_link>https://www.bcn3d.com/product/abs-bcn3d-filaments/</instruction_link>
@@ -39,7 +39,7 @@
         </supplier>
     </metadata>
     <properties>
-        <density>1.075</density>
+        <density>1.04</density>
         <diameter>1.75</diameter>
     </properties>
     <settings>
