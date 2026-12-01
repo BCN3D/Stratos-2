@@ -5,6 +5,7 @@
   - All print settings can now be adjusted in Custom mode without logging in.
   - Added Omega Impact ABS profile for Omega Hotend Tip 0.4 HF (replaces the previous 0.4 HF draft profile).
   - Added Omega Resistant Nylon support and profile for Omega Hotend Tip 0.4 HF.
+  - Aurora: material and hotend compatibility now matches the Omega I60.
 
 * Epsilon X50 and Epsilon X27:
   - Now use the Omega hotends (Omega Hotend Tip 0.4 HR, 0.4 HF, 0.6 HR and 0.6 HF), profiles and materials.

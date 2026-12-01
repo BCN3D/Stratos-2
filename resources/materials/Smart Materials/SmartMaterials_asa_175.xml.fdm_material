@@ -7,7 +7,7 @@
       <label>Smart Materials ASA</label>
       <color>White</color>
     </name>
-    <version>3</version>
+    <version>4</version>
     <GUID>0123112e-654f-499b-80ec-cfc1aaa58bd0</GUID>
       <color_code>#FFFFFF</color_code>
     <instruction_link>https://www.bcn3d.com/open-filament-network/</instruction_link> 
@@ -33,6 +33,7 @@
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
+      <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
       <hotend id="Omega Hotend Tip 0.6 HR">

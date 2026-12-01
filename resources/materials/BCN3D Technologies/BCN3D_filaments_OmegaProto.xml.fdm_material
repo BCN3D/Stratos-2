@@ -7,7 +7,7 @@
       <color>Black</color>
       <label>Omega Proto</label>
     </name>
-    <version>11</version>
+    <version>12</version>
     <GUID>23ab5ec3-903f-4fb2-ab84-e851258567eb</GUID>
     <color_code>#133033</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-proto-bcn3d-filaments/</instruction_link>
@@ -32,6 +32,7 @@
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3domega" />
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx50" />
       <machine_identifier manufacturer="BCN3D Technologies" product="bcn3dx27" />
+      <machine_identifier manufacturer="BCN3D Technologies" product="aurora" />
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
       <hotend id="Omega Hotend Tip 0.6 HR" />
