@@ -7,7 +7,7 @@
       <color>White</color>
       <label>Omega Impact ABS</label>
     </name>
-    <version>17</version>
+    <version>18</version>
     <GUID>23ab5333-944f-4aa2-ab84-e832158567eb</GUID>
     <color_code>#133033</color_code>
     <instruction_link>https://www.bcn3d.com/product/omega-impact-abs-bcn3d-filaments/</instruction_link>
@@ -35,12 +35,10 @@
       <hotend id="Omega Hotend Tip 0.4 HR">
       </hotend>
       <hotend id="Omega Hotend Tip 0.6 HR">
-        <setting key="hardware compatible">no</setting>
       </hotend>
       <hotend id="Omega Hotend Tip 0.4 HF">
       </hotend>
       <hotend id="Omega Hotend Tip 0.6 HF">
-          <setting key="hardware compatible">no</setting>
       </hotend>
       <hotend id="Hotend M (0.4mm)">
           <setting key="hardware compatible">no</setting>
