@@ -53,6 +53,7 @@ def _machineOf(definition_id: str) -> str:
 
 def _migrateStackFile(path: str, known_variants: Optional[Set[str]]) -> bool:
     parser = configparser.ConfigParser(interpolation = None)
+    parser.optionxform = str  # type: ignore  # Keep the case of keys when the file is written back.
     parser.read(path, encoding = "utf-8")
     if not parser.has_section("containers"):
         return False
