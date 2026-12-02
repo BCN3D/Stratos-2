@@ -6,16 +6,15 @@
   - Added Omega Impact ABS profile for Omega Hotend Tip 0.4 HF (replaces the previous 0.4 HF draft profile).
   - Added Omega Resistant Nylon support and profile for Omega Hotend Tip 0.4 HF.
   - Added PETG-CF (New Proto) material with profiles for Omega Hotend Tip 0.4 HR and 0.6 HR.
-  - Added a provisional Omega Impact ABS profile for Omega Hotend Tip 0.6 HR and 0.6 HF.
+  - Added Omega Impact ABS profiles for Omega Hotend Tip 0.6 HR and 0.6 HF.
 
 * Epsilon X50 and Epsilon X27:
   - Updated printer settings.
   - Impact ABS and PETG-CF (New Proto) are the available materials; you can still add your own materials and create custom profiles.
   - Added a 1.0 HF hotend tip.
-  - Added provisional Impact ABS profiles for 0.6 HR, 0.6 HF and 1.0 HF hotend tips.
+  - Added Impact ABS profiles for 0.6 HR, 0.6 HF and 1.0 HF hotend tips.
   - Maximum nozzle temperature changed to 350 °C.
   - Epsilon X50 and X27 printers configured with a previous version have their settings updated automatically.
-  - Removed the previous Epsilon X hotends, profiles and G2 materials.
 
 * Materials:
   - Corrected material densities to improve estimated print weight and cost.
