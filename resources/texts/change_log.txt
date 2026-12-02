@@ -11,8 +11,8 @@
 * Epsilon X50 and Epsilon X27:
   - Updated printer settings.
   - Impact ABS and PETG-CF (New Proto) are the available materials; you can still add your own materials and create custom profiles.
-  - Added provisional Impact ABS profiles for 0.6 HR and 0.6 HF hotend tips.
-  - Added a 1.0 HF hotend tip without a predefined material, so you can configure your own.
+  - Added a 1.0 HF hotend tip.
+  - Added provisional Impact ABS profiles for 0.6 HR, 0.6 HF and 1.0 HF hotend tips.
   - Maximum nozzle temperature changed to 350 °C.
   - Epsilon X50 and X27 printers configured with a previous version have their settings updated automatically.
   - Removed the previous Epsilon X hotends, profiles and G2 materials.
