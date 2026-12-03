@@ -8,7 +8,7 @@
 !define VIVERSION "2.4.0.0"
 !define COPYRIGHT "Copyright (c) 2026 BCN3D"
 !define DESCRIPTION "Application"
-!define LICENSE_TXT "C:\Users\Enric\Stratos-2\packaging\NSIS\..\..\packaging\cura_license.txt"
+!define LICENSE_TXT "${__FILEDIR__}\packaging\cura_license.txt"
 !define INSTALLER_NAME "BCN3D_Stratos-2.4.0.RC1.exe"
 !define MAIN_APP_EXE "BCN3D-Stratos.exe"
 !define INSTALL_TYPE "SetShellVarContext all"
@@ -44,15 +44,16 @@ InstallDir "$PROGRAMFILES64\${APP_NAME}"
 ######################################################################
 
 !include "MUI2.nsh"
+!addincludedir "${__FILEDIR__}\packaging\NSIS"
 !include fileassoc.nsh
 
 !define MUI_ABORTWARNING
 !define MUI_UNABORTWARNING
 
-!define MUI_ICON "C:\Users\Enric\Stratos-2\packaging\NSIS\..\..\packaging\icons\Cura.ico"
+!define MUI_ICON "${__FILEDIR__}\packaging\icons\Cura.ico"
 
-!define MUI_WELCOMEFINISHPAGE_BITMAP "C:\Users\Enric\Stratos-2\packaging\NSIS\..\..\packaging\NSIS\cura_banner_nsis.bmp"
-!define MUI_UNWELCOMEFINISHPAGE_BITMAP "C:\Users\Enric\Stratos-2\packaging\NSIS\..\..\packaging\NSIS\cura_banner_nsis.bmp"
+!define MUI_WELCOMEFINISHPAGE_BITMAP "${__FILEDIR__}\packaging\NSIS\cura_banner_nsis.bmp"
+!define MUI_UNWELCOMEFINISHPAGE_BITMAP "${__FILEDIR__}\packaging\NSIS\cura_banner_nsis.bmp"
 
 !insertmacro MUI_PAGE_WELCOME
 
@@ -110,7 +111,7 @@ SectionEnd
 
 Section -Icons_Reg
 SetOutPath "$INSTDIR"
-File /r "C:\Users\Enric\Stratos-2\dist\BCN3D-Stratos\*"
+File /r "${__FILEDIR__}\dist\BCN3D-Stratos\*"
 WriteUninstaller "$INSTDIR\uninstall.exe"
 
 !ifdef REG_START_MENU
