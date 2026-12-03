@@ -1,7 +1,7 @@
 # Copyright (c) 2022 UltiMaker B.V.
 # Cura's build system is released under the terms of the AGPLv3 or higher.
 
-!define APP_NAME "BCN3D Stratos 2.4.0.RC1"
+!define APP_NAME "BCN3D Stratos 2.4.0"
 !define COMP_NAME "BCN3D"
 !define WEB_SITE ""
 !define VERSION "2.4.0"
@@ -9,7 +9,7 @@
 !define COPYRIGHT "Copyright (c) 2026 BCN3D"
 !define DESCRIPTION "Application"
 !define LICENSE_TXT "${__FILEDIR__}\packaging\cura_license.txt"
-!define INSTALLER_NAME "BCN3D_Stratos-2.4.0.RC1.exe"
+!define INSTALLER_NAME "BCN3D_Stratos-2.4.0.exe"
 !define MAIN_APP_EXE "BCN3D-Stratos.exe"
 !define INSTALL_TYPE "SetShellVarContext all"
 !define REG_ROOT "HKLM"
