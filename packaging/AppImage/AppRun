@@ -10,6 +10,10 @@ export QT_QPA_FONTDIR=/usr/share/fonts
 export QT_QPA_PLATFORMTHEME=xdgdesktopportal
 export QT_XKB_CONFIG_ROOT=/usr/share/X11/xkb
 
+# The bundled Qt cannot create an OpenGL context on Wayland ("Could not probe OpenGL"):
+# default to X11 (XWayland). Users can still override it by setting QT_QPA_PLATFORM.
+export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"
+
 # Use the openssl.cnf packaged in the AppImage
 export OPENSSL_CONF="$scriptdir/openssl.cnf"
 
